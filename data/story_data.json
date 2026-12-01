@@ -9,7 +9,7 @@
           "text": "撿起零錢",
           "result_text": "你撿到了一些零錢。",
           "hp_change": 0,
-          "money_change": 15,
+          "money_change": 20,
           "give_random_item": null
         },
         {
